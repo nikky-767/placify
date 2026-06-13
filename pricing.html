@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Placify - Pricing & Plans</title>
+  <meta name="description" content="View pricing options for Placify's AI voice interviewer. Community and Enterprise tiers.">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Styling -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient background glows -->
+  <div class="ambient-glow glow-top"></div>
+  <div class="ambient-glow glow-mid"></div>
+
+  <!-- Global Sticky Navigation Header -->
+  <header>
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <div class="logo-symbol">P</div>
+        <span>Placify</span>
+      </a>
+      
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="pricing.html" class="active">Pricing</a></li>
+      </ul>
+      
+      <div class="nav-actions">
+        <a href="mailto:support@placify.com" class="btn btn-secondary">Contact support</a>
+        <a href="pricing.html" class="btn btn-primary">Get Started</a>
+      </div>
+
+      <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Toggle Navigation Menu">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Dropdown Navigation Menu Overlay -->
+  <div class="mobile-nav-overlay" id="mobile-menu">
+    <ul class="mobile-nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="features.html">Features</a></li>
+      <li><a href="pricing.html" class="active">Pricing</a></li>
+      <li><a href="pricing.html" class="btn btn-primary" style="margin-top: 16px;">Get Started</a></li>
+    </ul>
+  </div>
+
+  <!-- Subpage Header -->
+  <section class="section section-alt" style="padding: 60px 0;">
+    <div class="container" style="text-align: center;">
+      <h1 style="font-size: 2.8rem; margin-bottom: 12px;">Simple, Transparent Pricing</h1>
+      <p style="font-size: 1.15rem; max-width: 600px; margin: 0 auto;">
+        Choose between our open-source community edition or scalable enterprise cloud services.
+      </p>
+    </div>
+  </section>
+
+  <!-- Two-Column Interlocking Pricing Section -->
+  <section class="section">
+    <div class="container">
+      <div class="pricing-wrapper" style="max-width: 760px;">
+        <!-- Community Plan -->
+        <div class="pricing-card">
+          <h3>Community</h3>
+          <p style="margin-top: 8px;">For builders, hobbyists, and self-hosted deployments.</p>
+          <div class="price-box">
+            <span class="price-num">$0</span>
+            <span class="price-text">/ free forever</span>
+          </div>
+          <ul class="pricing-features-list">
+            <li><i data-lucide="check"></i> Self-hosted platform codebase</li>
+            <li><i data-lucide="check"></i> Core question generation logic</li>
+            <li><i data-lucide="check"></i> Local SQLite / Supabase schema</li>
+            <li><i data-lucide="check"></i> Custom voice agent credentials</li>
+            <li><i data-lucide="check"></i> Community forum support</li>
+          </ul>
+          <a href="https://github.com/hackertripati" target="_blank" class="btn btn-secondary" style="width: 100%;">Clone Repository</a>
+        </div>
+
+        <!-- Enterprise Plan (Featured/Interlocking) -->
+        <div class="pricing-card featured">
+          <div class="pricing-badge">Most Popular</div>
+          <h3>Enterprise</h3>
+          <p style="margin-top: 8px;">For professional recruitment teams scaling pipelines.</p>
+          <div class="price-box">
+            <span class="price-num">Custom</span>
+            <span class="price-text">/ scale billing</span>
+          </div>
+          <ul class="pricing-features-list">
+            <li><i data-lucide="check"></i> Unlimited managed cloud calling minutes</li>
+            <li><i data-lucide="check"></i> Interactive dashboard & transcript evaluations</li>
+            <li><i data-lucide="check"></i> Custom interviewer voices & configurations</li>
+            <li><i data-lucide="check"></i> Multi-tenant organizations & SAML SSO</li>
+            <li><i data-lucide="check"></i> Advanced ATS integrations & webhook APIs</li>
+            <li><i data-lucide="check"></i> 24/7 dedicated support & SLA guarantees</li>
+          </ul>
+          <a href="mailto:sales@placify.com" class="btn btn-primary" style="width: 100%;">Contact Sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section section-alt" style="border-top: 1px solid var(--border-light); border-bottom: 1px solid var(--border-light);">
+    <div class="container">
+      <div class="section-header" style="margin-bottom: 48px;">
+        <h2>Frequently Asked Questions</h2>
+        <p>Answers to common questions about Placify community licensing and enterprise billing.</p>
+      </div>
+
+      <div class="grid grid-2" style="max-width: 900px; margin: 0 auto; gap: 40px;">
+        <div>
+          <h4 style="font-size: 1.1rem; margin-bottom: 8px;">What is included in the Community Edition?</h4>
+          <p style="font-size: 0.95rem; line-height: 1.5;">
+            The Community version gives you full access to self-host the open-source platform, allowing you to plug in your own Supabase, Clerk, and Retell AI credentials.
+          </p>
+        </div>
+        <div>
+          <h4 style="font-size: 1.1rem; margin-bottom: 8px;">How is Enterprise billing calculated?</h4>
+          <p style="font-size: 0.95rem; line-height: 1.5;">
+            Enterprise licensing is customized based on active recruitment volume and active calling agent duration. Contact our team to design a package for your organization.
+          </p>
+        </div>
+        <div>
+          <h4 style="font-size: 1.1rem; margin-bottom: 8px;">Can we migrate from Community to Enterprise?</h4>
+          <p style="font-size: 0.95rem; line-height: 1.5;">
+            Yes. We provide automated database migration pipelines to move your self-hosted history and transcripts onto our fully managed cloud environment seamlessly.
+          </p>
+        </div>
+        <div>
+          <h4 style="font-size: 1.1rem; margin-bottom: 8px;">Do you support custom voice integration?</h4>
+          <p style="font-size: 0.95rem; line-height: 1.5;">
+            Yes, on both tiers. Community developers can configure ElevenLabs keys directly, while Enterprise clients get access to dedicated voice cloning and low-latency streams.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- High-Density Master Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Identity -->
+        <div class="footer-col">
+          <a href="index.html" class="logo">
+            <div class="logo-symbol">P</div>
+            <span>Placify</span>
+          </a>
+          <p style="margin-top: 16px;">
+            Next-generation AI agents that streamline recruitment pipelines by conducting natural, structured candidate conversations.
+          </p>
+          <ul class="footer-socials">
+            <li><a href="#" class="social-link" aria-label="Twitter"><i data-lucide="twitter"></i></a></li>
+            <li><a href="#" class="social-link" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a></li>
+            <li><a href="#" class="social-link" aria-label="GitHub"><i data-lucide="github"></i></a></li>
+          </ul>
+        </div>
+        
+        <!-- Product Ecosystem -->
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul class="footer-links-list">
+            <li><a href="features.html">Core Features</a></li>
+            <li><a href="#">Integration API</a></li>
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">Changelog</a></li>
+          </ul>
+        </div>
+        
+        <!-- Contact & Support -->
+        <div class="footer-col">
+          <h4>Contact & Support</h4>
+          <address class="footer-contact">
+            <span><i data-lucide="mail"></i> hello@placify.com</span>
+            <span><i data-lucide="phone"></i> +1 (800) 555-0199</span>
+            <span><i data-lucide="map-pin"></i> 100 Pine Street,<br>San Francisco, CA 94111</span>
+          </address>
+        </div>
+        
+        <!-- Legal & Compliance -->
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul class="footer-links-list">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Security Overview</a></li>
+            <li><a href="#">Trust Center</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 Placify. All rights reserved. Built by Hacker Tripati.</p>
+        <button class="btn btn-secondary" id="back-to-top-btn" style="padding: 8px 14px; gap: 8px; font-size: 0.85rem; color: #FFFFFF; background-color: rgba(255,255,255,0.05); border-color: rgba(255,255,255,0.1);">
+          Back to Top <i data-lucide="arrow-up" style="width: 14px; height: 14px;"></i>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="app.js"></script>
+</body>
+</html>
